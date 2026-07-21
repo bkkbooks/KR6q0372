@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0372_000-X.yaml, hash: 'sha256:e86a5682dadfd6bcd1ffbcd54194a1e1bd33a224791f1b9c4b1edeee6cc80fc9'}
+  - {seq: 0, filename: KR6q0372_000-X.yaml, hash: 'sha256:fabde8f3494a2fe6a65854b4d705c208f191dabadd5079cad48482906b89ab39'}
   - {seq: 1, filename: KR6q0372_001-X.yaml, hash: 'sha256:599e8e99ca1c62784108d96f42526290bf7b427d90b625c1073bf645e13e58a9'}
   - {seq: 2, filename: KR6q0372_002-X.yaml, hash: 'sha256:c52c4ffc59fe267247e12d0824f611b926ae9456789158a42c41f967e8f2b775'}
   - {seq: 3, filename: KR6q0372_003-X.yaml, hash: 'sha256:21bf4697af5d41f9c71831121456544b6dd64ac8596a1e1eb8420780987dae47'}
   - {seq: 4, filename: KR6q0372_004-X.yaml, hash: 'sha256:f443109c75dbd7c08bd357289987ac45f6d0922f0d1acfe0d755c356a80b2f70'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0372_000-X.markers.yaml, hash: 'sha256:91717c8e97a9eb6e0b1b3dea62f52342e81f1f3bd39a0dddec2a2aa0dec84e26'}
+  - {seq: 0, role: markers, filename: assets/KR6q0372_000-X.markers.yaml, hash: 'sha256:7761fb294bf00f795df1ae7c731ce3e1ca37f58abc58c2b18769c7ef053062d0'}
   - {seq: 1, role: markers, filename: assets/KR6q0372_001-X.markers.yaml, hash: 'sha256:7f68e1c729f7e53ad4975386e2ae798a0c81999de165809e4756141d39271d36'}
   - {seq: 2, role: markers, filename: assets/KR6q0372_002-X.markers.yaml, hash: 'sha256:59cce6cc0041ac98061985f1fd7234f224f870c43f5dc763b21ed2d40e622753'}
   - {seq: 3, role: markers, filename: assets/KR6q0372_003-X.markers.yaml, hash: 'sha256:f3d1b448c7ea150f47aee17907275079e22273f7257b5e7b7fd07cd1e83d81e8'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0372_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1442-A 旅泊菴稿序
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0372_X_000-mulu-2
     span:
-    - front
+    - body
     - 494
     - 494
   label: No. 1442-B 旅泊菴稿序
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0372_X_000-mulu-3
     span:
-    - front
+    - body
     - 1262
     - 1262
   label: 旅泊菴稿目錄
@@ -3081,4 +3081,4 @@ table_of_contents:
   label: 結語
   type: mulu
   level: 1
-hash: sha256:6ce0dddd044c44a53cec1e2367c69d0270a12569b62cf8e5e0cf208e7d97a7de
+hash: sha256:dbd91423f3d964b89a595520bc693af9b8a57d5703e702df32c0223f9d621ffd
